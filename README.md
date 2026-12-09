@@ -118,9 +118,3 @@ python tic_tac_toe_ai.py
 Then choose `1` to play against the computer in the console, or `2` to print
 the Minimax vs Alpha-Beta comparison table.
 
-## Cited code
-
-The Tic-Tac-Toe part was written by the team. Any public code used in other
-parts must be listed here:
-
-- _(none for this part; add other entries if your teammates used any)_
